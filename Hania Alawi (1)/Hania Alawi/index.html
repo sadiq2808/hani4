@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SkyWings – Experience the Magic of Flight</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+<nav>
+ <a class="logo" href="#top">◌ UiXShuvo</a>
+ <ul><li><a href="#about">ABOUT</a></li><li><a href="#tour">TOUR</a></li><li><a href="#package">PACKAGE</a></li><li><a href="#contact">CONTACT</a></li></ul>
+ <a class="btn" href="#contact">Book Trip</a>
+</nav>
+
+<header class="hero" id="top">
+ <div class="steps"><i>1</i><i>2</i><i>3</i></div>
+ <div class="hero-txt">
+  <small>ELEVATE YOUR TRAVEL JOURNEY</small>
+  <h1>Experience<br>The Magic Of<br>Flight!</h1>
+  <div class="cta"><a class="btn blue" href="#contact">Book A Trip Now</a><button class="dot" aria-label="Play"></button></div>
+ </div>
+ <img class="plane" alt="" src="images/plane.jpg">
+ <a class="know" href="#tour"><b>Know More <span>→</span></b><div><img class="avimg" alt="" src="images/avatars.jpg"><p><strong>Awesome Places</strong>Discover The World One Adventure At A Time!</p></div></a>
+</header>
+
+<div class="brands">
+ <div class="follow">Follow <i></i><i class="f"></i><i></i><i></i></div>
+ <span>airbnb</span><span>Booking.com</span><span>trivago</span><span>Expedia</span>
+</div>
+
+<section class="sec" id="tour">
+ <div class="head"><div><h2>Popular Destination</h2><p class="sub">Unleash Your Wanderlust With SkyWings</p></div>
+ <div class="arrows"><button id="prev" aria-label="Previous">‹</button><button id="next" class="on" aria-label="Next">›</button></div></div>
+ <div class="cards" id="cards"></div>
+</section>
+
+<section class="sec mid" id="package">
+ <h2>Journey To The Skies Made Simple!</h2>
+ <p class="sub" style="max-width:320px;margin:10px auto 0;line-height:1.6">Travelling Is A Wonderful Way To Explore New Places, Learn About Different Cultures, And Gain Unique Experiences.</p>
+ <div class="flow">
+  <div class="fc"><em>◉</em>Find Your<br>Destination</div>
+  <div class="fc act">
+   <img class="circ" alt="" src="images/ticket-sea.jpg">
+   <em>▣</em><b style="font-size:14px">Book<br>A Ticket</b><p>Travelling Is A Wonderful Way To Explore New Places, Learn About Different Cultures, And Gain Unique Experiences.</p><a href="#contact">LEARN MORE ›</a>
+  </div>
+  <div class="fc"><em>▤</em>Pay &amp;<br>Start Journey</div>
+ </div>
+</section>
+
+<section class="sec" id="about">
+ <div class="promo">
+  <div class="pimg"><img alt="Child playing on the beach" src="images/kid-beach.jpg"></div>
+  <div>
+   <div class="t"><h2>Unleash</h2><p>Travelling Is A Wonderful Way To Explore New Places, Learn About Different Cultures, And Gain Unique</p></div>
+   <h2>Wanderlust With</h2>
+   <div class="t r"><p>Travelling Is A Wonderful Way To Explore New Places, Learn About Different Cultures</p><h2>SkyWings</h2></div>
+  </div>
+ </div>
+ <div class="bar"><div class="off">20% OFF <small>Till 28 September, 2023</small></div><a class="bk" href="#contact">Book A Flight Now &nbsp;→</a></div>
+</section>
+
+<section class="sec" id="contact">
+ <h2>Contact Us</h2><p class="sub">Tell us where you want to go. We reply within one working day.</p>
+ <div class="contact">
+  <div class="info">
+   <h2>Let's plan your next flight</h2>
+   <p>Send us your dates and destination and we will put together fares and a day-by-day plan.</p>
+   <ul><li>✉ hello@skywings.com</li><li>☎ +62 21 5555 0123</li><li>⌖ Jl. Sudirman 12, Jakarta, Indonesia</li></ul>
+  </div>
+  <form id="f" novalidate>
+   <div class="two"><input name="n" placeholder="Full name" aria-label="Full name"><input name="e" type="email" placeholder="Email address" aria-label="Email"></div>
+   <div class="two"><input name="d" placeholder="Destination" aria-label="Destination"><input name="t" type="date" aria-label="Travel date"></div>
+   <textarea name="m" placeholder="Your message" aria-label="Message"></textarea>
+   <button class="btn blue" style="padding:15px">Send message</button>
+   <p class="msg" id="msg" role="status"></p>
+  </form>
+ </div>
+</section>
+<footer>© 2026 SkyWings. All rights reserved.</footer>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
